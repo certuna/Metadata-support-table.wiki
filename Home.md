@@ -1,19 +1,4 @@
 
-Tables Generator
-
-    LaTeX
-    HTML
-    Text
-    Markdown
-    MediaWiki
-
-↧ Expand ↧
-Put tabs between columns
-Compact mode
-Line breaks as <br>
-Result (click "Generate" to refresh)
-Copy to clipboard
-  Preview
 
 | Type        | Field                                                          | Level          | id3v2.4                   | Vorbis                           | Kodi     | Apple Music | Plex             | Navidrome       | Subsonic API    | Emby     | Spotify |
 |-------------|----------------------------------------------------------------|----------------|---------------------------|----------------------------------|----------|-------------|------------------|-----------------|-----------------|----------|---------|
